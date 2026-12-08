@@ -364,6 +364,20 @@ input[type=file]::file-selector-button:hover {
     font-size: 0.85rem;
 }
 
+.options-row input[type=radio],
+.options-row input[type=checkbox] {
+    margin-right: 0.35rem;
+}
+
+.options-row label {
+    margin-right: 1.2rem;
+}
+
+.question-label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
 @media (max-width: 900px) {
     .header {
         flex-direction: column;

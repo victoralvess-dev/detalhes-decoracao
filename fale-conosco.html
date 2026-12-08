@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Detalhes Decorações e Paisagismo </title>
+    <title> Fale Conosco | Detalhes Decorações e Paisagismo </title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -25,20 +25,18 @@
         </nav>
     </header>
 
-    
-
     <div class="form-card">
-        <form action="" method="get">
+        <form id="form-orcamento">
             <h2> Fale Conosco </h2>
 
             <div class="form-row">
                 <div>
                     <label for="nome"> Nome: </label>
-                    <input type="text" name="nome" id="nome">
+                    <input type="text" name="nome" id="nome" required>
                 </div>
                 <div>
                     <label for="tel"> Telefone: </label>
-                    <input type="tel" name="tel" id="tel" pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" placeholder="Ex: (84) 99999-9999">
+                    <input type="tel" name="tel" id="tel" pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" title="Formato: (84) 99999-9999" placeholder="Ex: (84) 99999-9999" required>
                 </div>
             </div>
 
@@ -52,11 +50,11 @@
                     <input type="text" name="localizacao" id="localizacao" placeholder="Ex: Barro Vermelho, Natal/RN.">
                 </div>
             </div>
-            
+
             <div class="form-row">
                 <div>
                     <label for="area"> Área aproximada (m²): </label>
-                    <input type="number" name="area" id="area" placeholder="Ex: 150">
+                    <input type="number" name="area" id="area" min="1" placeholder="Ex: 150">
                 </div>
                 <div>
                     <label for="data"> Data do Evento ou Prazo Desejado: </label>
@@ -68,7 +66,7 @@
             <select name="foco" id="foco">
                 <option value=""> Selecione um foco... </option>
                 <option value="projeto-paisagistico"> Projeto Paisagístico </option>
-                <option value="locação-de-moveis-ou-plantas"> Locação de Móveis/Plantas </option>
+                <option value="locacao-de-moveis-ou-plantas"> Locação de Móveis/Plantas </option>
                 <option value="manutencao-ou-consultoria"> Manutenção ou Consultoria </option>
                 <option value="outros"> Outros </option>
             </select>
@@ -78,11 +76,11 @@
                     <p class="question-label"> O seu espaço é: </p>
                 </div>
                 <div class="options-row">
-                    <input type="radio" name="espaco" id="residencial">
+                    <input type="radio" name="espaco" id="residencial" value="Residencial">
                     <label for="residencial"> Residencial </label>
-                    <input type="radio" name="espaco" id="comercial">
+                    <input type="radio" name="espaco" id="comercial" value="Comercial">
                     <label for="comercial"> Comercial </label>
-                    <input type="radio" name="espaco" id="evento">
+                    <input type="radio" name="espaco" id="evento" value="Evento">
                     <label for="evento"> Evento </label>
                 </div>
             </div>
@@ -91,33 +89,31 @@
             <select name="orcamento" id="orcamento">
                 <option value=""> Selecione uma faixa... </option>
                 <option value="ate-3k"> Até R$ 3.000 </option>
-                <option value="3k-8k"> R$ 3.000 a R$ 8.000</option>
+                <option value="3k-8k"> R$ 3.000 a R$ 8.000 </option>
                 <option value="8k-15k"> R$ 8.000 a R$ 15.000 </option>
-                <option value="acima-15k"> Acima de R$ 15.000</option>
+                <option value="acima-15k"> Acima de R$ 15.000 </option>
             </select>
-           
-            <label for="file"> Envie uma foto do espaço atual ou uma referência que deseja: </label>
-            <input type="file" name="file" id="file">
 
             <div class="form-box">
                 <div class="form-group">
                     <p class="question-label"> Prefere ser respondido por: </p>
                 </div>
                 <div class="options-row">
-                    <input type="checkbox" name="contato" id="whatsapp">
-                    <label for="whatsapp"> Whatsapp </label>
-                    <input type="checkbox" name="contato" id="email-2">
+                    <input type="checkbox" name="contato" id="whatsapp" value="WhatsApp">
+                    <label for="whatsapp"> WhatsApp </label>
+                    <input type="checkbox" name="contato" id="email-2" value="E-mail">
                     <label for="email-2"> E-mail </label>
-                    <input type="checkbox" name="contato" id="ligacao">
+                    <input type="checkbox" name="contato" id="ligacao" value="Ligação">
                     <label for="ligacao"> Ligação </label>
                 </div>
-                
-            </div>  
+            </div>
 
             <label for="observacoes"> Observações: </label>
             <textarea name="observacoes" id="observacoes"></textarea>
 
-            <button type="submit"> Enviar </button>
+            <p> Depois de enviar, você pode mandar fotos do espaço direto na conversa do WhatsApp. </p>
+
+            <button type="submit"> Enviar pelo WhatsApp </button>
         </form>
     </div>
 
