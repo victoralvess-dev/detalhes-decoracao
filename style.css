@@ -424,6 +424,50 @@ input[type=file]::file-selector-button:hover {
     margin-bottom: 2rem;
 }
 
+.sobre {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem 2rem;
+}
+
+.sobre-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+    align-items: center;
+}
+
+.sobre h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.sobre p {
+    margin-bottom: 1rem;
+}
+
+.sobre-foto {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.servicos h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.sobre-figura {
+    margin: 0;
+    text-align: center;
+}
+
+.sobre-figura figcaption {
+    margin-top: 0.8rem;
+    font-weight: 600;
+}
+
 @media (max-width: 900px) {
     .header {
         flex-direction: column;
@@ -443,6 +487,10 @@ input[type=file]::file-selector-button:hover {
     }
 
     .cards-servicos {
+        grid-template-columns: 1fr;
+    }
+
+        .sobre-conteudo {
         grid-template-columns: 1fr;
     }
 }
