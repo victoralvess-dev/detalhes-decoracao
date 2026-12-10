@@ -71,3 +71,16 @@ if (formulario) {
         window.open(link, '_blank');
     });
 }
+
+// Menu hambúrguer (celular)
+const botaoMenu = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".nav-menu");
+
+if (botaoMenu && menu) {
+    botaoMenu.addEventListener("click", function () {
+        const aberto = menu.classList.toggle("aberto");
+        botaoMenu.setAttribute("aria-expanded", aberto);
+        botaoMenu.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+        botaoMenu.textContent = aberto ? "✕" : "☰";
+    });
+}
