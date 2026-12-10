@@ -72,11 +72,15 @@ a {
     letter-spacing: 0.5px;
     white-space: nowrap;
     text-decoration: none; /* Remove sublinhado dos links */
+    padding: 0.4rem 0.9rem;
+    transition: background-color 0.2s;
 }
 
 .nav-link:hover,
 .nav-link:focus-visible {
-    color: #FFF5E4;
+    background-color: #BDD2B6;
+    color: #40513B;
+    border-radius: 999px;
 }
 
 /* Botão Destacado "FALE CONOSCO" */
@@ -465,6 +469,11 @@ input[type=file]::file-selector-button:hover {
 
 .sobre-figura figcaption {
     margin-top: 0.8rem;
+    font-weight: 600;
+}
+
+.card-servico a {
+    color: #40513B;
     font-weight: 600;
 }
 
